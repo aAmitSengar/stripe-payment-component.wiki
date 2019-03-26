@@ -1,1 +1,1 @@
-na
+this is a sample project for building stripe payment app in angular
